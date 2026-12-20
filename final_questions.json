@@ -1,0 +1,1202 @@
+[
+  {
+    "question": "Q1: The owner contributes $200 cash to the business. Which entry is correct?",
+    "options": [
+      "Debit Owner Capital $200; credit Cash $200",
+      "Debit Cash $200; credit Owner Capital $200",
+      "Debit Expense $200; credit Cash $200",
+      "Debit Cash $200; credit Revenue $200"
+    ],
+    "answer": 1,
+    "explanation": "Owner investment increases an asset and equity.",
+    "topic": "Foundations"
+  },
+  {
+    "question": "Q2: The owner contributes $300 cash to the business. Which entry is correct?",
+    "options": [
+      "Debit Owner Capital $300; credit Cash $300",
+      "Debit Expense $300; credit Cash $300",
+      "Debit Cash $300; credit Owner Capital $300",
+      "Debit Cash $300; credit Revenue $300"
+    ],
+    "answer": 2,
+    "explanation": "Owner investment increases an asset and equity.",
+    "topic": "Foundations"
+  },
+  {
+    "question": "Q3: The owner contributes $400 cash to the business. Which entry is correct?",
+    "options": [
+      "Debit Owner Capital $400; credit Cash $400",
+      "Debit Expense $400; credit Cash $400",
+      "Debit Cash $400; credit Owner Capital $400",
+      "Debit Cash $400; credit Revenue $400"
+    ],
+    "answer": 2,
+    "explanation": "Owner investment increases an asset and equity.",
+    "topic": "Foundations"
+  },
+  {
+    "question": "Q4: The owner contributes $500 cash to the business. Which entry is correct?",
+    "options": [
+      "Debit Owner Capital $500; credit Cash $500",
+      "Debit Expense $500; credit Cash $500",
+      "Debit Cash $500; credit Revenue $500",
+      "Debit Cash $500; credit Owner Capital $500"
+    ],
+    "answer": 3,
+    "explanation": "Owner investment increases an asset and equity.",
+    "topic": "Foundations"
+  },
+  {
+    "question": "Q5: The owner contributes $600 cash to the business. Which entry is correct?",
+    "options": [
+      "Debit Expense $600; credit Cash $600",
+      "Debit Owner Capital $600; credit Cash $600",
+      "Debit Cash $600; credit Revenue $600",
+      "Debit Cash $600; credit Owner Capital $600"
+    ],
+    "answer": 3,
+    "explanation": "Owner investment increases an asset and equity.",
+    "topic": "Foundations"
+  },
+  {
+    "question": "Q6: The owner contributes $700 cash to the business. Which entry is correct?",
+    "options": [
+      "Debit Cash $700; credit Revenue $700",
+      "Debit Owner Capital $700; credit Cash $700",
+      "Debit Cash $700; credit Owner Capital $700",
+      "Debit Expense $700; credit Cash $700"
+    ],
+    "answer": 2,
+    "explanation": "Owner investment increases an asset and equity.",
+    "topic": "Foundations"
+  },
+  {
+    "question": "Q7: The owner contributes $800 cash to the business. Which entry is correct?",
+    "options": [
+      "Debit Cash $800; credit Revenue $800",
+      "Debit Expense $800; credit Cash $800",
+      "Debit Cash $800; credit Owner Capital $800",
+      "Debit Owner Capital $800; credit Cash $800"
+    ],
+    "answer": 2,
+    "explanation": "Owner investment increases an asset and equity.",
+    "topic": "Foundations"
+  },
+  {
+    "question": "Q8: The owner contributes $900 cash to the business. Which entry is correct?",
+    "options": [
+      "Debit Cash $900; credit Revenue $900",
+      "Debit Expense $900; credit Cash $900",
+      "Debit Owner Capital $900; credit Cash $900",
+      "Debit Cash $900; credit Owner Capital $900"
+    ],
+    "answer": 3,
+    "explanation": "Owner investment increases an asset and equity.",
+    "topic": "Foundations"
+  },
+  {
+    "question": "Q9: The owner contributes $1,000 cash to the business. Which entry is correct?",
+    "options": [
+      "Debit Cash $1,000; credit Owner Capital $1,000",
+      "Debit Cash $1,000; credit Revenue $1,000",
+      "Debit Expense $1,000; credit Cash $1,000",
+      "Debit Owner Capital $1,000; credit Cash $1,000"
+    ],
+    "answer": 0,
+    "explanation": "Owner investment increases an asset and equity.",
+    "topic": "Foundations"
+  },
+  {
+    "question": "Q10: The owner contributes $1,100 cash to the business. Which entry is correct?",
+    "options": [
+      "Debit Owner Capital $1,100; credit Cash $1,100",
+      "Debit Cash $1,100; credit Revenue $1,100",
+      "Debit Cash $1,100; credit Owner Capital $1,100",
+      "Debit Expense $1,100; credit Cash $1,100"
+    ],
+    "answer": 2,
+    "explanation": "Owner investment increases an asset and equity.",
+    "topic": "Foundations"
+  },
+  {
+    "question": "A business receives a $300 customer deposit before performing services. Under accrual accounting, what is the initial entry?",
+    "options": [
+      "Debit Expense $300; credit Cash $300",
+      "Debit Cash $300; credit Unearned Revenue $300",
+      "Debit Accounts Receivable $300; credit Cash $300",
+      "Debit Cash $300; credit Service Revenue $300"
+    ],
+    "answer": 1,
+    "explanation": "The obligation to perform is initially a liability.",
+    "topic": "Account classification"
+  },
+  {
+    "question": "A business receives a $450 customer deposit before performing services. Under accrual accounting, what is the initial entry?",
+    "options": [
+      "Debit Accounts Receivable $450; credit Cash $450",
+      "Debit Expense $450; credit Cash $450",
+      "Debit Cash $450; credit Unearned Revenue $450",
+      "Debit Cash $450; credit Service Revenue $450"
+    ],
+    "answer": 2,
+    "explanation": "The obligation to perform is initially a liability.",
+    "topic": "Account classification"
+  },
+  {
+    "question": "A business receives a $600 customer deposit before performing services. Under accrual accounting, what is the initial entry?",
+    "options": [
+      "Debit Cash $600; credit Service Revenue $600",
+      "Debit Cash $600; credit Unearned Revenue $600",
+      "Debit Expense $600; credit Cash $600",
+      "Debit Accounts Receivable $600; credit Cash $600"
+    ],
+    "answer": 1,
+    "explanation": "The obligation to perform is initially a liability.",
+    "topic": "Account classification"
+  },
+  {
+    "question": "A business receives a $750 customer deposit before performing services. Under accrual accounting, what is the initial entry?",
+    "options": [
+      "Debit Expense $750; credit Cash $750",
+      "Debit Cash $750; credit Unearned Revenue $750",
+      "Debit Cash $750; credit Service Revenue $750",
+      "Debit Accounts Receivable $750; credit Cash $750"
+    ],
+    "answer": 1,
+    "explanation": "The obligation to perform is initially a liability.",
+    "topic": "Account classification"
+  },
+  {
+    "question": "A business receives a $900 customer deposit before performing services. Under accrual accounting, what is the initial entry?",
+    "options": [
+      "Debit Cash $900; credit Service Revenue $900",
+      "Debit Accounts Receivable $900; credit Cash $900",
+      "Debit Cash $900; credit Unearned Revenue $900",
+      "Debit Expense $900; credit Cash $900"
+    ],
+    "answer": 2,
+    "explanation": "The obligation to perform is initially a liability.",
+    "topic": "Account classification"
+  },
+  {
+    "question": "A business receives a $1,050 customer deposit before performing services. Under accrual accounting, what is the initial entry?",
+    "options": [
+      "Debit Cash $1,050; credit Service Revenue $1,050",
+      "Debit Accounts Receivable $1,050; credit Cash $1,050",
+      "Debit Expense $1,050; credit Cash $1,050",
+      "Debit Cash $1,050; credit Unearned Revenue $1,050"
+    ],
+    "answer": 3,
+    "explanation": "The obligation to perform is initially a liability.",
+    "topic": "Account classification"
+  },
+  {
+    "question": "A business receives a $1,200 customer deposit before performing services. Under accrual accounting, what is the initial entry?",
+    "options": [
+      "Debit Expense $1,200; credit Cash $1,200",
+      "Debit Cash $1,200; credit Service Revenue $1,200",
+      "Debit Cash $1,200; credit Unearned Revenue $1,200",
+      "Debit Accounts Receivable $1,200; credit Cash $1,200"
+    ],
+    "answer": 2,
+    "explanation": "The obligation to perform is initially a liability.",
+    "topic": "Account classification"
+  },
+  {
+    "question": "A business receives a $1,350 customer deposit before performing services. Under accrual accounting, what is the initial entry?",
+    "options": [
+      "Debit Cash $1,350; credit Unearned Revenue $1,350",
+      "Debit Accounts Receivable $1,350; credit Cash $1,350",
+      "Debit Cash $1,350; credit Service Revenue $1,350",
+      "Debit Expense $1,350; credit Cash $1,350"
+    ],
+    "answer": 0,
+    "explanation": "The obligation to perform is initially a liability.",
+    "topic": "Account classification"
+  },
+  {
+    "question": "A business receives a $1,500 customer deposit before performing services. Under accrual accounting, what is the initial entry?",
+    "options": [
+      "Debit Cash $1,500; credit Service Revenue $1,500",
+      "Debit Expense $1,500; credit Cash $1,500",
+      "Debit Cash $1,500; credit Unearned Revenue $1,500",
+      "Debit Accounts Receivable $1,500; credit Cash $1,500"
+    ],
+    "answer": 2,
+    "explanation": "The obligation to perform is initially a liability.",
+    "topic": "Account classification"
+  },
+  {
+    "question": "A business receives a $1,650 customer deposit before performing services. Under accrual accounting, what is the initial entry?",
+    "options": [
+      "Debit Cash $1,650; credit Service Revenue $1,650",
+      "Debit Cash $1,650; credit Unearned Revenue $1,650",
+      "Debit Expense $1,650; credit Cash $1,650",
+      "Debit Accounts Receivable $1,650; credit Cash $1,650"
+    ],
+    "answer": 1,
+    "explanation": "The obligation to perform is initially a liability.",
+    "topic": "Account classification"
+  },
+  {
+    "question": "A business issues an invoice for $360 of completed services. Which entry is correct?",
+    "options": [
+      "Debit Accounts Receivable $360; credit Service Revenue $360",
+      "Debit Accounts Payable $360; credit Cash $360",
+      "Debit Revenue $360; credit Accounts Receivable $360",
+      "Debit Cash $360; credit Revenue $360"
+    ],
+    "answer": 0,
+    "explanation": "An unpaid invoice creates a receivable and earned revenue.",
+    "topic": "Journal entries"
+  },
+  {
+    "question": "A business issues an invoice for $480 of completed services. Which entry is correct?",
+    "options": [
+      "Debit Accounts Receivable $480; credit Service Revenue $480",
+      "Debit Cash $480; credit Revenue $480",
+      "Debit Revenue $480; credit Accounts Receivable $480",
+      "Debit Accounts Payable $480; credit Cash $480"
+    ],
+    "answer": 0,
+    "explanation": "An unpaid invoice creates a receivable and earned revenue.",
+    "topic": "Journal entries"
+  },
+  {
+    "question": "A business issues an invoice for $600 of completed services. Which entry is correct?",
+    "options": [
+      "Debit Accounts Payable $600; credit Cash $600",
+      "Debit Cash $600; credit Revenue $600",
+      "Debit Accounts Receivable $600; credit Service Revenue $600",
+      "Debit Revenue $600; credit Accounts Receivable $600"
+    ],
+    "answer": 2,
+    "explanation": "An unpaid invoice creates a receivable and earned revenue.",
+    "topic": "Journal entries"
+  },
+  {
+    "question": "A business issues an invoice for $720 of completed services. Which entry is correct?",
+    "options": [
+      "Debit Cash $720; credit Revenue $720",
+      "Debit Revenue $720; credit Accounts Receivable $720",
+      "Debit Accounts Payable $720; credit Cash $720",
+      "Debit Accounts Receivable $720; credit Service Revenue $720"
+    ],
+    "answer": 3,
+    "explanation": "An unpaid invoice creates a receivable and earned revenue.",
+    "topic": "Journal entries"
+  },
+  {
+    "question": "A business issues an invoice for $840 of completed services. Which entry is correct?",
+    "options": [
+      "Debit Accounts Receivable $840; credit Service Revenue $840",
+      "Debit Revenue $840; credit Accounts Receivable $840",
+      "Debit Accounts Payable $840; credit Cash $840",
+      "Debit Cash $840; credit Revenue $840"
+    ],
+    "answer": 0,
+    "explanation": "An unpaid invoice creates a receivable and earned revenue.",
+    "topic": "Journal entries"
+  },
+  {
+    "question": "A business issues an invoice for $960 of completed services. Which entry is correct?",
+    "options": [
+      "Debit Accounts Payable $960; credit Cash $960",
+      "Debit Cash $960; credit Revenue $960",
+      "Debit Accounts Receivable $960; credit Service Revenue $960",
+      "Debit Revenue $960; credit Accounts Receivable $960"
+    ],
+    "answer": 2,
+    "explanation": "An unpaid invoice creates a receivable and earned revenue.",
+    "topic": "Journal entries"
+  },
+  {
+    "question": "A business issues an invoice for $1,080 of completed services. Which entry is correct?",
+    "options": [
+      "Debit Revenue $1,080; credit Accounts Receivable $1,080",
+      "Debit Accounts Payable $1,080; credit Cash $1,080",
+      "Debit Accounts Receivable $1,080; credit Service Revenue $1,080",
+      "Debit Cash $1,080; credit Revenue $1,080"
+    ],
+    "answer": 2,
+    "explanation": "An unpaid invoice creates a receivable and earned revenue.",
+    "topic": "Journal entries"
+  },
+  {
+    "question": "A business issues an invoice for $1,200 of completed services. Which entry is correct?",
+    "options": [
+      "Debit Cash $1,200; credit Revenue $1,200",
+      "Debit Revenue $1,200; credit Accounts Receivable $1,200",
+      "Debit Accounts Receivable $1,200; credit Service Revenue $1,200",
+      "Debit Accounts Payable $1,200; credit Cash $1,200"
+    ],
+    "answer": 2,
+    "explanation": "An unpaid invoice creates a receivable and earned revenue.",
+    "topic": "Journal entries"
+  },
+  {
+    "question": "A business issues an invoice for $1,320 of completed services. Which entry is correct?",
+    "options": [
+      "Debit Revenue $1,320; credit Accounts Receivable $1,320",
+      "Debit Cash $1,320; credit Revenue $1,320",
+      "Debit Accounts Payable $1,320; credit Cash $1,320",
+      "Debit Accounts Receivable $1,320; credit Service Revenue $1,320"
+    ],
+    "answer": 3,
+    "explanation": "An unpaid invoice creates a receivable and earned revenue.",
+    "topic": "Journal entries"
+  },
+  {
+    "question": "A business issues an invoice for $1,440 of completed services. Which entry is correct?",
+    "options": [
+      "Debit Accounts Receivable $1,440; credit Service Revenue $1,440",
+      "Debit Accounts Payable $1,440; credit Cash $1,440",
+      "Debit Cash $1,440; credit Revenue $1,440",
+      "Debit Revenue $1,440; credit Accounts Receivable $1,440"
+    ],
+    "answer": 0,
+    "explanation": "An unpaid invoice creates a receivable and earned revenue.",
+    "topic": "Journal entries"
+  },
+  {
+    "question": "A vendor bill for $300 of utilities is received but not paid. What is the accrual entry?",
+    "options": [
+      "Debit Utilities Expense $300; credit Accounts Payable $300",
+      "Debit Utilities Expense $300; credit Cash $300",
+      "Debit Cash $300; credit Revenue $300",
+      "Debit Accounts Payable $300; credit Cash $300"
+    ],
+    "answer": 0,
+    "explanation": "Recognize expense and payable before payment.",
+    "topic": "Accounts payable"
+  },
+  {
+    "question": "A vendor bill for $375 of utilities is received but not paid. What is the accrual entry?",
+    "options": [
+      "Debit Utilities Expense $375; credit Accounts Payable $375",
+      "Debit Cash $375; credit Revenue $375",
+      "Debit Utilities Expense $375; credit Cash $375",
+      "Debit Accounts Payable $375; credit Cash $375"
+    ],
+    "answer": 0,
+    "explanation": "Recognize expense and payable before payment.",
+    "topic": "Accounts payable"
+  },
+  {
+    "question": "A vendor bill for $450 of utilities is received but not paid. What is the accrual entry?",
+    "options": [
+      "Debit Accounts Payable $450; credit Cash $450",
+      "Debit Cash $450; credit Revenue $450",
+      "Debit Utilities Expense $450; credit Accounts Payable $450",
+      "Debit Utilities Expense $450; credit Cash $450"
+    ],
+    "answer": 2,
+    "explanation": "Recognize expense and payable before payment.",
+    "topic": "Accounts payable"
+  },
+  {
+    "question": "A vendor bill for $525 of utilities is received but not paid. What is the accrual entry?",
+    "options": [
+      "Debit Utilities Expense $525; credit Accounts Payable $525",
+      "Debit Accounts Payable $525; credit Cash $525",
+      "Debit Utilities Expense $525; credit Cash $525",
+      "Debit Cash $525; credit Revenue $525"
+    ],
+    "answer": 0,
+    "explanation": "Recognize expense and payable before payment.",
+    "topic": "Accounts payable"
+  },
+  {
+    "question": "A vendor bill for $600 of utilities is received but not paid. What is the accrual entry?",
+    "options": [
+      "Debit Cash $600; credit Revenue $600",
+      "Debit Utilities Expense $600; credit Accounts Payable $600",
+      "Debit Utilities Expense $600; credit Cash $600",
+      "Debit Accounts Payable $600; credit Cash $600"
+    ],
+    "answer": 1,
+    "explanation": "Recognize expense and payable before payment.",
+    "topic": "Accounts payable"
+  },
+  {
+    "question": "A vendor bill for $675 of utilities is received but not paid. What is the accrual entry?",
+    "options": [
+      "Debit Utilities Expense $675; credit Cash $675",
+      "Debit Accounts Payable $675; credit Cash $675",
+      "Debit Cash $675; credit Revenue $675",
+      "Debit Utilities Expense $675; credit Accounts Payable $675"
+    ],
+    "answer": 3,
+    "explanation": "Recognize expense and payable before payment.",
+    "topic": "Accounts payable"
+  },
+  {
+    "question": "A vendor bill for $750 of utilities is received but not paid. What is the accrual entry?",
+    "options": [
+      "Debit Accounts Payable $750; credit Cash $750",
+      "Debit Utilities Expense $750; credit Cash $750",
+      "Debit Cash $750; credit Revenue $750",
+      "Debit Utilities Expense $750; credit Accounts Payable $750"
+    ],
+    "answer": 3,
+    "explanation": "Recognize expense and payable before payment.",
+    "topic": "Accounts payable"
+  },
+  {
+    "question": "A vendor bill for $825 of utilities is received but not paid. What is the accrual entry?",
+    "options": [
+      "Debit Cash $825; credit Revenue $825",
+      "Debit Utilities Expense $825; credit Accounts Payable $825",
+      "Debit Utilities Expense $825; credit Cash $825",
+      "Debit Accounts Payable $825; credit Cash $825"
+    ],
+    "answer": 1,
+    "explanation": "Recognize expense and payable before payment.",
+    "topic": "Accounts payable"
+  },
+  {
+    "question": "A vendor bill for $900 of utilities is received but not paid. What is the accrual entry?",
+    "options": [
+      "Debit Utilities Expense $900; credit Accounts Payable $900",
+      "Debit Cash $900; credit Revenue $900",
+      "Debit Accounts Payable $900; credit Cash $900",
+      "Debit Utilities Expense $900; credit Cash $900"
+    ],
+    "answer": 0,
+    "explanation": "Recognize expense and payable before payment.",
+    "topic": "Accounts payable"
+  },
+  {
+    "question": "A vendor bill for $975 of utilities is received but not paid. What is the accrual entry?",
+    "options": [
+      "Debit Accounts Payable $975; credit Cash $975",
+      "Debit Cash $975; credit Revenue $975",
+      "Debit Utilities Expense $975; credit Accounts Payable $975",
+      "Debit Utilities Expense $975; credit Cash $975"
+    ],
+    "answer": 2,
+    "explanation": "Recognize expense and payable before payment.",
+    "topic": "Accounts payable"
+  },
+  {
+    "question": "Bank statement $9,000; deposit in transit $400; outstanding checks $150. Adjusted bank balance?",
+    "options": [
+      "$8,450",
+      "$9,000",
+      "$9,250",
+      "$9,550"
+    ],
+    "answer": 2,
+    "explanation": "Add deposits in transit and subtract outstanding checks.",
+    "topic": "Bank reconciliations"
+  },
+  {
+    "question": "Bank statement $9,200; deposit in transit $420; outstanding checks $160. Adjusted bank balance?",
+    "options": [
+      "$9,460",
+      "$9,200",
+      "$9,780",
+      "$8,620"
+    ],
+    "answer": 0,
+    "explanation": "Add deposits in transit and subtract outstanding checks.",
+    "topic": "Bank reconciliations"
+  },
+  {
+    "question": "Bank statement $9,400; deposit in transit $440; outstanding checks $170. Adjusted bank balance?",
+    "options": [
+      "$10,010",
+      "$8,790",
+      "$9,400",
+      "$9,670"
+    ],
+    "answer": 3,
+    "explanation": "Add deposits in transit and subtract outstanding checks.",
+    "topic": "Bank reconciliations"
+  },
+  {
+    "question": "Bank statement $9,600; deposit in transit $460; outstanding checks $180. Adjusted bank balance?",
+    "options": [
+      "$9,880",
+      "$10,240",
+      "$9,600",
+      "$8,960"
+    ],
+    "answer": 0,
+    "explanation": "Add deposits in transit and subtract outstanding checks.",
+    "topic": "Bank reconciliations"
+  },
+  {
+    "question": "Bank statement $9,800; deposit in transit $480; outstanding checks $190. Adjusted bank balance?",
+    "options": [
+      "$9,800",
+      "$10,090",
+      "$10,470",
+      "$9,130"
+    ],
+    "answer": 1,
+    "explanation": "Add deposits in transit and subtract outstanding checks.",
+    "topic": "Bank reconciliations"
+  },
+  {
+    "question": "Bank statement $10,000; deposit in transit $500; outstanding checks $200. Adjusted bank balance?",
+    "options": [
+      "$10,300",
+      "$10,000",
+      "$9,300",
+      "$10,700"
+    ],
+    "answer": 0,
+    "explanation": "Add deposits in transit and subtract outstanding checks.",
+    "topic": "Bank reconciliations"
+  },
+  {
+    "question": "Bank statement $10,200; deposit in transit $520; outstanding checks $210. Adjusted bank balance?",
+    "options": [
+      "$10,930",
+      "$10,200",
+      "$9,470",
+      "$10,510"
+    ],
+    "answer": 3,
+    "explanation": "Add deposits in transit and subtract outstanding checks.",
+    "topic": "Bank reconciliations"
+  },
+  {
+    "question": "Bank statement $10,400; deposit in transit $540; outstanding checks $220. Adjusted bank balance?",
+    "options": [
+      "$9,640",
+      "$10,400",
+      "$10,720",
+      "$11,160"
+    ],
+    "answer": 2,
+    "explanation": "Add deposits in transit and subtract outstanding checks.",
+    "topic": "Bank reconciliations"
+  },
+  {
+    "question": "Bank statement $10,600; deposit in transit $560; outstanding checks $230. Adjusted bank balance?",
+    "options": [
+      "$9,810",
+      "$10,930",
+      "$10,600",
+      "$11,390"
+    ],
+    "answer": 1,
+    "explanation": "Add deposits in transit and subtract outstanding checks.",
+    "topic": "Bank reconciliations"
+  },
+  {
+    "question": "Bank statement $10,800; deposit in transit $580; outstanding checks $240. Adjusted bank balance?",
+    "options": [
+      "$11,140",
+      "$10,800",
+      "$9,980",
+      "$11,620"
+    ],
+    "answer": 0,
+    "explanation": "Add deposits in transit and subtract outstanding checks.",
+    "topic": "Bank reconciliations"
+  },
+  {
+    "question": "A $1,200 annual insurance policy was recorded as prepaid. What is one month of insurance expense?",
+    "options": [
+      "$1,200",
+      "$200",
+      "$100",
+      "$1,100"
+    ],
+    "answer": 2,
+    "explanation": "Divide total cost by 12 months.",
+    "topic": "Adjusting entries"
+  },
+  {
+    "question": "A $1,320 annual insurance policy was recorded as prepaid. What is one month of insurance expense?",
+    "options": [
+      "$1,320",
+      "$1,210",
+      "$220",
+      "$110"
+    ],
+    "answer": 3,
+    "explanation": "Divide total cost by 12 months.",
+    "topic": "Adjusting entries"
+  },
+  {
+    "question": "A $1,440 annual insurance policy was recorded as prepaid. What is one month of insurance expense?",
+    "options": [
+      "$1,440",
+      "$240",
+      "$120",
+      "$1,320"
+    ],
+    "answer": 2,
+    "explanation": "Divide total cost by 12 months.",
+    "topic": "Adjusting entries"
+  },
+  {
+    "question": "A $1,560 annual insurance policy was recorded as prepaid. What is one month of insurance expense?",
+    "options": [
+      "$260",
+      "$1,430",
+      "$130",
+      "$1,560"
+    ],
+    "answer": 2,
+    "explanation": "Divide total cost by 12 months.",
+    "topic": "Adjusting entries"
+  },
+  {
+    "question": "A $1,680 annual insurance policy was recorded as prepaid. What is one month of insurance expense?",
+    "options": [
+      "$280",
+      "$1,540",
+      "$1,680",
+      "$140"
+    ],
+    "answer": 3,
+    "explanation": "Divide total cost by 12 months.",
+    "topic": "Adjusting entries"
+  },
+  {
+    "question": "A $1,800 annual insurance policy was recorded as prepaid. What is one month of insurance expense?",
+    "options": [
+      "$300",
+      "$1,650",
+      "$1,800",
+      "$150"
+    ],
+    "answer": 3,
+    "explanation": "Divide total cost by 12 months.",
+    "topic": "Adjusting entries"
+  },
+  {
+    "question": "A $1,920 annual insurance policy was recorded as prepaid. What is one month of insurance expense?",
+    "options": [
+      "$1,760",
+      "$160",
+      "$320",
+      "$1,920"
+    ],
+    "answer": 1,
+    "explanation": "Divide total cost by 12 months.",
+    "topic": "Adjusting entries"
+  },
+  {
+    "question": "A $2,040 annual insurance policy was recorded as prepaid. What is one month of insurance expense?",
+    "options": [
+      "$340",
+      "$1,870",
+      "$2,040",
+      "$170"
+    ],
+    "answer": 3,
+    "explanation": "Divide total cost by 12 months.",
+    "topic": "Adjusting entries"
+  },
+  {
+    "question": "A $2,160 annual insurance policy was recorded as prepaid. What is one month of insurance expense?",
+    "options": [
+      "$360",
+      "$2,160",
+      "$1,980",
+      "$180"
+    ],
+    "answer": 3,
+    "explanation": "Divide total cost by 12 months.",
+    "topic": "Adjusting entries"
+  },
+  {
+    "question": "A $2,280 annual insurance policy was recorded as prepaid. What is one month of insurance expense?",
+    "options": [
+      "$380",
+      "$2,280",
+      "$190",
+      "$2,090"
+    ],
+    "answer": 2,
+    "explanation": "Divide total cost by 12 months.",
+    "topic": "Adjusting entries"
+  },
+  {
+    "question": "Revenue is $10,000 and cost of sales is $4,000. What is gross profit?",
+    "options": [
+      "$6,000",
+      "$10,000",
+      "$14,000",
+      "$4,000"
+    ],
+    "answer": 0,
+    "explanation": "Gross profit equals revenue minus cost of sales.",
+    "topic": "Financial reporting"
+  },
+  {
+    "question": "Revenue is $11,000 and cost of sales is $4,400. What is gross profit?",
+    "options": [
+      "$15,400",
+      "$11,000",
+      "$4,400",
+      "$6,600"
+    ],
+    "answer": 3,
+    "explanation": "Gross profit equals revenue minus cost of sales.",
+    "topic": "Financial reporting"
+  },
+  {
+    "question": "Revenue is $12,000 and cost of sales is $4,800. What is gross profit?",
+    "options": [
+      "$16,800",
+      "$7,200",
+      "$12,000",
+      "$4,800"
+    ],
+    "answer": 1,
+    "explanation": "Gross profit equals revenue minus cost of sales.",
+    "topic": "Financial reporting"
+  },
+  {
+    "question": "Revenue is $13,000 and cost of sales is $5,200. What is gross profit?",
+    "options": [
+      "$5,200",
+      "$7,800",
+      "$13,000",
+      "$18,200"
+    ],
+    "answer": 1,
+    "explanation": "Gross profit equals revenue minus cost of sales.",
+    "topic": "Financial reporting"
+  },
+  {
+    "question": "Revenue is $14,000 and cost of sales is $5,600. What is gross profit?",
+    "options": [
+      "$19,600",
+      "$5,600",
+      "$14,000",
+      "$8,400"
+    ],
+    "answer": 3,
+    "explanation": "Gross profit equals revenue minus cost of sales.",
+    "topic": "Financial reporting"
+  },
+  {
+    "question": "Revenue is $15,000 and cost of sales is $6,000. What is gross profit?",
+    "options": [
+      "$15,000",
+      "$9,000",
+      "$21,000",
+      "$6,000"
+    ],
+    "answer": 1,
+    "explanation": "Gross profit equals revenue minus cost of sales.",
+    "topic": "Financial reporting"
+  },
+  {
+    "question": "Revenue is $16,000 and cost of sales is $6,400. What is gross profit?",
+    "options": [
+      "$16,000",
+      "$9,600",
+      "$22,400",
+      "$6,400"
+    ],
+    "answer": 1,
+    "explanation": "Gross profit equals revenue minus cost of sales.",
+    "topic": "Financial reporting"
+  },
+  {
+    "question": "Revenue is $17,000 and cost of sales is $6,800. What is gross profit?",
+    "options": [
+      "$10,200",
+      "$23,800",
+      "$17,000",
+      "$6,800"
+    ],
+    "answer": 0,
+    "explanation": "Gross profit equals revenue minus cost of sales.",
+    "topic": "Financial reporting"
+  },
+  {
+    "question": "Revenue is $18,000 and cost of sales is $7,200. What is gross profit?",
+    "options": [
+      "$25,200",
+      "$10,800",
+      "$18,000",
+      "$7,200"
+    ],
+    "answer": 1,
+    "explanation": "Gross profit equals revenue minus cost of sales.",
+    "topic": "Financial reporting"
+  },
+  {
+    "question": "Revenue is $19,000 and cost of sales is $7,600. What is gross profit?",
+    "options": [
+      "$11,400",
+      "$19,000",
+      "$26,600",
+      "$7,600"
+    ],
+    "answer": 0,
+    "explanation": "Gross profit equals revenue minus cost of sales.",
+    "topic": "Financial reporting"
+  },
+  {
+    "question": "Revenue $20,000, cost of sales $8,000. What is gross margin?",
+    "options": [
+      "20%",
+      "80%",
+      "40%",
+      "60%"
+    ],
+    "answer": 3,
+    "explanation": "(Revenue minus cost of sales) divided by revenue = 60%.",
+    "topic": "Financial ratios"
+  },
+  {
+    "question": "Revenue $22,000, cost of sales $8,800. What is gross margin?",
+    "options": [
+      "20%",
+      "40%",
+      "60%",
+      "80%"
+    ],
+    "answer": 2,
+    "explanation": "(Revenue minus cost of sales) divided by revenue = 60%.",
+    "topic": "Financial ratios"
+  },
+  {
+    "question": "Revenue $24,000, cost of sales $9,600. What is gross margin?",
+    "options": [
+      "80%",
+      "40%",
+      "60%",
+      "20%"
+    ],
+    "answer": 2,
+    "explanation": "(Revenue minus cost of sales) divided by revenue = 60%.",
+    "topic": "Financial ratios"
+  },
+  {
+    "question": "Revenue $26,000, cost of sales $10,400. What is gross margin?",
+    "options": [
+      "60%",
+      "40%",
+      "20%",
+      "80%"
+    ],
+    "answer": 0,
+    "explanation": "(Revenue minus cost of sales) divided by revenue = 60%.",
+    "topic": "Financial ratios"
+  },
+  {
+    "question": "Revenue $28,000, cost of sales $11,200. What is gross margin?",
+    "options": [
+      "60%",
+      "40%",
+      "20%",
+      "80%"
+    ],
+    "answer": 0,
+    "explanation": "(Revenue minus cost of sales) divided by revenue = 60%.",
+    "topic": "Financial ratios"
+  },
+  {
+    "question": "Revenue $30,000, cost of sales $12,000. What is gross margin?",
+    "options": [
+      "80%",
+      "60%",
+      "40%",
+      "20%"
+    ],
+    "answer": 1,
+    "explanation": "(Revenue minus cost of sales) divided by revenue = 60%.",
+    "topic": "Financial ratios"
+  },
+  {
+    "question": "Revenue $32,000, cost of sales $12,800. What is gross margin?",
+    "options": [
+      "60%",
+      "20%",
+      "80%",
+      "40%"
+    ],
+    "answer": 0,
+    "explanation": "(Revenue minus cost of sales) divided by revenue = 60%.",
+    "topic": "Financial ratios"
+  },
+  {
+    "question": "Revenue $34,000, cost of sales $13,600. What is gross margin?",
+    "options": [
+      "40%",
+      "20%",
+      "80%",
+      "60%"
+    ],
+    "answer": 3,
+    "explanation": "(Revenue minus cost of sales) divided by revenue = 60%.",
+    "topic": "Financial ratios"
+  },
+  {
+    "question": "Revenue $36,000, cost of sales $14,400. What is gross margin?",
+    "options": [
+      "40%",
+      "20%",
+      "80%",
+      "60%"
+    ],
+    "answer": 3,
+    "explanation": "(Revenue minus cost of sales) divided by revenue = 60%.",
+    "topic": "Financial ratios"
+  },
+  {
+    "question": "Revenue $38,000, cost of sales $15,200. What is gross margin?",
+    "options": [
+      "40%",
+      "60%",
+      "20%",
+      "80%"
+    ],
+    "answer": 1,
+    "explanation": "(Revenue minus cost of sales) divided by revenue = 60%.",
+    "topic": "Financial ratios"
+  },
+  {
+    "question": "Assets: cash $3,000 and receivables $1,500; liabilities: payables $1,000. What is equity?",
+    "options": [
+      "$5,500",
+      "$3,500",
+      "$1,000",
+      "$4,500"
+    ],
+    "answer": 1,
+    "explanation": "Equity equals assets minus liabilities.",
+    "topic": "Accounting equation"
+  },
+  {
+    "question": "Assets: cash $3,200 and receivables $1,600; liabilities: payables $1,100. What is equity?",
+    "options": [
+      "$5,900",
+      "$1,100",
+      "$3,700",
+      "$4,800"
+    ],
+    "answer": 2,
+    "explanation": "Equity equals assets minus liabilities.",
+    "topic": "Accounting equation"
+  },
+  {
+    "question": "Assets: cash $3,400 and receivables $1,700; liabilities: payables $1,200. What is equity?",
+    "options": [
+      "$1,200",
+      "$5,100",
+      "$6,300",
+      "$3,900"
+    ],
+    "answer": 3,
+    "explanation": "Equity equals assets minus liabilities.",
+    "topic": "Accounting equation"
+  },
+  {
+    "question": "Assets: cash $3,600 and receivables $1,800; liabilities: payables $1,300. What is equity?",
+    "options": [
+      "$6,700",
+      "$5,400",
+      "$4,100",
+      "$1,300"
+    ],
+    "answer": 2,
+    "explanation": "Equity equals assets minus liabilities.",
+    "topic": "Accounting equation"
+  },
+  {
+    "question": "Assets: cash $3,800 and receivables $1,900; liabilities: payables $1,400. What is equity?",
+    "options": [
+      "$5,700",
+      "$7,100",
+      "$1,400",
+      "$4,300"
+    ],
+    "answer": 3,
+    "explanation": "Equity equals assets minus liabilities.",
+    "topic": "Accounting equation"
+  },
+  {
+    "question": "Assets: cash $4,000 and receivables $2,000; liabilities: payables $1,500. What is equity?",
+    "options": [
+      "$1,500",
+      "$6,000",
+      "$4,500",
+      "$7,500"
+    ],
+    "answer": 2,
+    "explanation": "Equity equals assets minus liabilities.",
+    "topic": "Accounting equation"
+  },
+  {
+    "question": "Assets: cash $4,200 and receivables $2,100; liabilities: payables $1,600. What is equity?",
+    "options": [
+      "$1,600",
+      "$6,300",
+      "$4,700",
+      "$7,900"
+    ],
+    "answer": 2,
+    "explanation": "Equity equals assets minus liabilities.",
+    "topic": "Accounting equation"
+  },
+  {
+    "question": "Assets: cash $4,400 and receivables $2,200; liabilities: payables $1,700. What is equity?",
+    "options": [
+      "$1,700",
+      "$8,300",
+      "$4,900",
+      "$6,600"
+    ],
+    "answer": 2,
+    "explanation": "Equity equals assets minus liabilities.",
+    "topic": "Accounting equation"
+  },
+  {
+    "question": "Assets: cash $4,600 and receivables $2,300; liabilities: payables $1,800. What is equity?",
+    "options": [
+      "$5,100",
+      "$6,900",
+      "$1,800",
+      "$8,700"
+    ],
+    "answer": 0,
+    "explanation": "Equity equals assets minus liabilities.",
+    "topic": "Accounting equation"
+  },
+  {
+    "question": "Assets: cash $4,800 and receivables $2,400; liabilities: payables $1,900. What is equity?",
+    "options": [
+      "$1,900",
+      "$7,200",
+      "$9,100",
+      "$5,300"
+    ],
+    "answer": 3,
+    "explanation": "Equity equals assets minus liabilities.",
+    "topic": "Accounting equation"
+  },
+  {
+    "question": "Accounts Receivable began at $0; $2,000 of credit sales were billed and $500 collected. Ending receivables?",
+    "options": [
+      "$2,500",
+      "$1,500",
+      "$500",
+      "$2,000"
+    ],
+    "answer": 1,
+    "explanation": "Credit sales increase receivables and collections reduce them.",
+    "topic": "Ledger balances"
+  },
+  {
+    "question": "Accounts Receivable began at $0; $2,200 of credit sales were billed and $550 collected. Ending receivables?",
+    "options": [
+      "$2,750",
+      "$1,650",
+      "$550",
+      "$2,200"
+    ],
+    "answer": 1,
+    "explanation": "Credit sales increase receivables and collections reduce them.",
+    "topic": "Ledger balances"
+  },
+  {
+    "question": "Accounts Receivable began at $0; $2,400 of credit sales were billed and $600 collected. Ending receivables?",
+    "options": [
+      "$3,000",
+      "$2,400",
+      "$1,800",
+      "$600"
+    ],
+    "answer": 2,
+    "explanation": "Credit sales increase receivables and collections reduce them.",
+    "topic": "Ledger balances"
+  },
+  {
+    "question": "Accounts Receivable began at $0; $2,600 of credit sales were billed and $650 collected. Ending receivables?",
+    "options": [
+      "$1,950",
+      "$650",
+      "$2,600",
+      "$3,250"
+    ],
+    "answer": 0,
+    "explanation": "Credit sales increase receivables and collections reduce them.",
+    "topic": "Ledger balances"
+  },
+  {
+    "question": "Accounts Receivable began at $0; $2,800 of credit sales were billed and $700 collected. Ending receivables?",
+    "options": [
+      "$2,800",
+      "$700",
+      "$2,100",
+      "$3,500"
+    ],
+    "answer": 2,
+    "explanation": "Credit sales increase receivables and collections reduce them.",
+    "topic": "Ledger balances"
+  },
+  {
+    "question": "Accounts Receivable began at $0; $3,000 of credit sales were billed and $750 collected. Ending receivables?",
+    "options": [
+      "$750",
+      "$3,750",
+      "$2,250",
+      "$3,000"
+    ],
+    "answer": 2,
+    "explanation": "Credit sales increase receivables and collections reduce them.",
+    "topic": "Ledger balances"
+  },
+  {
+    "question": "Accounts Receivable began at $0; $3,200 of credit sales were billed and $800 collected. Ending receivables?",
+    "options": [
+      "$2,400",
+      "$3,200",
+      "$4,000",
+      "$800"
+    ],
+    "answer": 0,
+    "explanation": "Credit sales increase receivables and collections reduce them.",
+    "topic": "Ledger balances"
+  },
+  {
+    "question": "Accounts Receivable began at $0; $3,400 of credit sales were billed and $850 collected. Ending receivables?",
+    "options": [
+      "$2,550",
+      "$3,400",
+      "$4,250",
+      "$850"
+    ],
+    "answer": 0,
+    "explanation": "Credit sales increase receivables and collections reduce them.",
+    "topic": "Ledger balances"
+  },
+  {
+    "question": "Accounts Receivable began at $0; $3,600 of credit sales were billed and $900 collected. Ending receivables?",
+    "options": [
+      "$2,700",
+      "$900",
+      "$4,500",
+      "$3,600"
+    ],
+    "answer": 0,
+    "explanation": "Credit sales increase receivables and collections reduce them.",
+    "topic": "Ledger balances"
+  },
+  {
+    "question": "Accounts Receivable began at $0; $3,800 of credit sales were billed and $950 collected. Ending receivables?",
+    "options": [
+      "$4,750",
+      "$3,800",
+      "$950",
+      "$2,850"
+    ],
+    "answer": 3,
+    "explanation": "Credit sales increase receivables and collections reduce them.",
+    "topic": "Ledger balances"
+  }
+]
